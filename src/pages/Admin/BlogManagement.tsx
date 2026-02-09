@@ -52,7 +52,7 @@ const useBlogManagement = () => {
         return;
       }
 
-      const response = await fetch('http://localhost:5000/api/blog/admin/all', {
+      const response = await fetch('https://godsy-server.onrender.com/api/blog/admin/all', {
         headers: { 'Authorization': `Bearer ${token}` },
       });
 
@@ -84,7 +84,7 @@ const useBlogManagement = () => {
 
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch(`http://localhost:5000/api/blog/admin/${postToDelete._id}`, {
+      const response = await fetch(`https://godsy-server.onrender.com/api/blog/admin/${postToDelete._id}`, {
         method: 'DELETE',
         headers: { 'Authorization': `Bearer ${token}` },
       });

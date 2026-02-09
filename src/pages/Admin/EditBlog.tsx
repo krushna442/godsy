@@ -51,7 +51,7 @@ const EditBlogPage: React.FC = () => {
         const token = localStorage.getItem('token'); // Matching the 'token' key we fixed
         if (!token) return navigate('/admin/login');
 
-        const response = await fetch(`http://localhost:5000/api/blog/admin/${id}`, {
+        const response = await fetch(`https://godsy-server.onrender.com/api/blog/admin/${id}`, {
           headers: { 'Authorization': `Bearer ${token}` },
         });
 
@@ -99,7 +99,7 @@ const EditBlogPage: React.FC = () => {
 
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch(`http://localhost:5000/api/blog/admin/${id}`, {
+      const response = await fetch(`https://godsy-server.onrender.com/api/blog/admin/${id}`, {
         method: 'PUT', // Use PUT for updates
         headers: { 'Authorization': `Bearer ${token}` },
         body: apiFormData,

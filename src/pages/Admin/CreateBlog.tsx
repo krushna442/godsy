@@ -64,7 +64,7 @@ const CreateBlogPage: React.FC = () => {
       const token = localStorage.getItem('adminToken');
       if (!token) return navigate('/admin/login');
 
-      const response = await fetch('http://localhost:5000/api/blog/admin', {
+      const response = await fetch('https://godsy-server.onrender.com/api/blog/admin', {
         method: 'POST',
         headers: { 'Authorization': `Bearer ${token}` },
         body: apiFormData,

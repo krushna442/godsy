@@ -35,7 +35,7 @@ const BlogPostDetail: React.FC = () => {
     const fetchPost = async () => {
       setLoading(true);
       try {
-        const response = await fetch(`http://localhost:5000/api/blog/${slug}`);
+        const response = await fetch(`https://godsy-server.onrender.com/api/blog/${slug}`);
         const result = await response.json();
 
         if (!response.ok) {

@@ -26,7 +26,7 @@ const AuditManagement: React.FC = () => {
     const fetchAudits = async () => {
       try {
         const token = localStorage.getItem('token');
-        const response = await fetch('http://localhost:5000/api/audit', {
+        const response = await fetch('https://godsy-server.onrender.com/api/audit', {
           headers: { 'Authorization': `Bearer ${token}` }
         });
         const result = await response.json();
