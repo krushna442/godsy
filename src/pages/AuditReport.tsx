@@ -23,7 +23,7 @@ const AuditReportPage: React.FC = () => {
   setStatus('loading');
 
   try {
-    const response = await fetch('https://godsy-server.onrender.com/api/audit/submit', {
+    const response = await fetch('http://localhost:5000/api/audit/submit', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

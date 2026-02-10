@@ -12,7 +12,7 @@ const MessageManagement = () => {
   useEffect(() => {
     const fetchMessages = async () => {
       const token = localStorage.getItem('token');
-      const res = await fetch('https://godsy-server.onrender.com/api/contact', {
+      const res = await fetch('http://localhost:5000/api/contact', {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const result = await res.json();

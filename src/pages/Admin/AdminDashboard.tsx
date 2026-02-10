@@ -64,15 +64,15 @@ const AdminDashboard: React.FC = () => {
         const headers = { 'Authorization': `Bearer ${token}` };
         
         // 1. Fetch Blog Count
-        const blogRes = await fetch('https://godsy-server.onrender.com/api/blog/admin/all', { headers });
+        const blogRes = await fetch('http://localhost:5000/api/blog/admin/all', { headers });
         const blogData = await blogRes.json();
 
         // 2. Fetch Audit Request Count
-        const auditRes = await fetch('https://godsy-server.onrender.com/api/audit', { headers });
+        const auditRes = await fetch('http://localhost:5000/api/audit', { headers });
         const auditData = await auditRes.json();
 
         // 3. Fetch Contact Inquiry Count
-        const contactRes = await fetch('https://godsy-server.onrender.com/api/contact', { headers });
+        const contactRes = await fetch('http://localhost:5000/api/contact', { headers });
         const contactData = await contactRes.json();
 
         // Security check: if any return 401, redirect to login
